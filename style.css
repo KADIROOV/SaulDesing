@@ -1,0 +1,353 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #222831;
+}
+
+.header {
+  padding: 48px 96px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: #eeeeee1a solid 1px;
+}
+
+.header h1 {
+  font-family: "Oswald", sans-serif;
+  color: #eeeeee;
+  font-size: 24px;
+}
+
+.header .navs {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.navs a {
+  color: #eeeeee;
+  text-decoration: none;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.navs a:hover {
+  color: #00adb5;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+  padding-top: 39px;
+  margin: 163px auto;
+}
+
+.heroo {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 20px;
+}
+
+.hero-content h1 {
+  font-weight: 700;
+  font-size: 96px;
+  text-transform: uppercase;
+  color: #eeeeee;
+  line-height: 96px;
+  margin-bottom: 48px;
+}
+
+.hero-content span {
+  color: #00adb5;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 24px;
+}
+
+.hero-btns .btn-1 {
+  width: 136px;
+  height: 47px;
+  background-color: #00adb5;
+  color: #eeeeee;
+  border: none;
+  border-radius: 24px;
+  font-size: 19px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 700;
+  font-style: bold;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-btns .btn-1:hover {
+  background-color: #00adb5cc;
+  transform: scale(1.1);
+}
+
+.hero-btns .btn-2 {
+  width: 223px;
+  height: 47px;
+  background-color: #393e46;
+  color: #eeeeee;
+  border: none;
+  border-radius: 24px;
+  font-size: 19px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 700;
+}
+
+.hero-2 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 73px;
+}
+
+.hero-2-content .inner {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 26px;
+}
+
+.inner h1 {
+  font-weight: 700;
+  font-size: 64px;
+  color: #eeeeee;
+}
+
+.inner h1 span {
+  color: #00adb5;
+}
+
+.hero-2-content p {
+  font-weight: 400;
+  color: #eeeeee;
+  font-size: 18px;
+  width: 389px;
+}
+
+.hero-2-content p span {
+  color: #eeeeee;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vector2 {
+  margin: 65px 165px;
+}
+
+.hero-3 {
+  padding: 269px 120px;
+}
+
+.hero-3 h1 {
+  font-weight: 700;
+  font-size: 64px;
+  color: #eeeeee;
+  margin-bottom: 16px;
+}
+
+.hero-3 h1 span {
+  color: #00adb5;
+}
+
+.card-navs {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 16px;
+}
+.navvs {
+  width: 88px;
+  height: 47px;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #eeeeee;
+  border: 1px solid #eeeeee;
+  border-radius: 24px;
+  margin-bottom: 48px;
+  text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.navvs:hover {
+  background-color: #00adb5;
+  transform: scale(1.1);
+}
+
+.last-navv {
+  width: 174px;
+}
+
+.cards {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 48px;
+}
+
+.card1,
+.card2,
+.card3 {
+  width: 368px;
+  height: 280px;
+  background-color: #393e46;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-4 {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+}
+
+.left-side h1 {
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 80px;
+}
+
+.left-side h1 span {
+  color: #00adb5;
+}
+
+.form-side .user-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.user-form .user-name,
+.user-email {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+
+.user-name label,
+.user-email label {
+  color: #eeeeee;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.user-name input,
+.user-email input {
+  width: 288px;
+  height: 59px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border: none;
+  outline: none;
+  padding: 16px 24px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+  color: #eeeeee;
+}
+
+.message-form .messagee {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message-form .messagee label {
+  color: #eeeeee;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.message-form .messagee textarea {
+  width: 100%;
+  height: 150px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border: none;
+  outline: none;
+  padding: 16px 24px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+  color: #eeeeee;
+}
+
+.submit-btn {
+  width: 232px;
+  height: 47px;
+  margin-top: 24px;
+  background-color: #00adb5;
+  color: #eeeeee;
+  text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.8);
+  border: none;
+  border-radius: 24px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 700;
+}
+
+footer {
+  margin-top: 258px;
+  border-top: 1px solid #eeeeee1a;
+}
+
+.footer-navs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  gap: 48px;
+}
+
+.footer-navs a {
+  color: #eeeeee;
+  text-decoration: none;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.social-at {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 48px 0;
+  color: #eeeeee;
+}
+
+.social-at .socials {
+  width: 32px;
+  height: 32px;
+  background-color: #393e46;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer p {
+  text-align: end;
+  color: #eeeeee;
+  margin: 48px 96px;
+}
